@@ -1,0 +1,150 @@
+==============================================================================
+Radzählung Berlin — Rohdatenanalyse
+Eingabedatei: /opt/data/radzaehlung_ana/gesamtdatei-stundenwerte.xlsx
+==============================================================================
+Tabellenblätter: ['Hinweise', 'Legende', 'Standortdaten', 'Jahresdatei 2012', 'Jahresdatei 2013', 'Jahresdatei 2014', 'Jahresdatei 2015', 'Jahresdatei 2016', 'Jahresdatei 2017', 'Jahresdatei 2018', 'Jahresdatei 2019', 'Jahresdatei 2020', 'Jahresdatei 2021', 'Jahresdatei 2022', 'Jahresdatei 2023', 'Jahresdatei 2024', 'Jahresdatei 2025']
+Jahresblätter (14): 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025
+
+Standortdaten: 35 Zählstellen (kanonische Schlüssel nach Namesteil):
+  CW-JU-O    14-CW-JU-O   Straße des 17. Juni Ost in Betrieb seit 2021-07-27
+  CW-JU-W    14-CW-JU-W   Straße des 17. Juni West in Betrieb seit 2021-07-27
+  CW-PRI     13-CW-PRI    Prinzregentenstraße    in Betrieb seit 2015-04-01
+  FK-FRA-O   06-FK-FRA-O  Frankfurter Allee Ost  in Betrieb seit 2016-06-01
+  FK-FRA-W   06-FK-FRA-W  Frankfurter Allee West in Betrieb seit 2016-06-01
+  FK-OBB-O   05-FK-OBB-O  Oberbaumbrücke Ost     in Betrieb seit 2015-06-01
+  FK-OBB-W   05-FK-OBB-W  Oberbaumbrücke West    in Betrieb seit 2015-06-01
+  FK-ST      07-FK-ST     Strausberger Platz     in Betrieb seit 2024-04-22
+  LI-PUP     26-LI-PUP    Paul-und-Paula-Uferweg in Betrieb seit 2015-06-01
+  MH-ALB     24-MH-ALB    Alberichstraße         in Betrieb seit 2015-07-01
+  MI-AL-W    01-MI-AL-W   Karl-Marx-Allee        in Betrieb seit 2021-12-16
+  MI-JAN-N   02-MI-JAN-N  Jannowitzbrücke Nord   in Betrieb seit 2015-04-01
+  MI-JAN-S   02-MI-JAN-S  Jannowitzbrücke Süd    in Betrieb seit 2015-04-01
+  MI-NO      04-MI-NO     Nordufer               in Betrieb seit 2023-10-16
+  MI-SAN-O   03-MI-SAN-O  Invalidenstraße Ost    in Betrieb seit 2015-06-01
+  MI-SAN-W   03-MI-SAN-W  Invalidenstraße West   in Betrieb seit 2015-06-01
+  NK-MAY     21-NK-MAY    Maybachufer            in Betrieb seit 2016-05-01
+  PA-BER-N   10-PA-BER-N  Berliner Straße Nord   in Betrieb seit 2016-05-01
+  PA-BER-S   10-PA-BER-S  Berliner Straße Süd    in Betrieb seit 2016-05-01
+  PA-SA-S    09-PA-SA-S   Schönhauser Allee      in Betrieb seit 2024-04-22
+  PA-SCH     12-PA-SCH    Schwedter Steg         in Betrieb seit 2012-03-01
+  PA-SE-N    11-PA-SE-N   Senefelder Platz Nord  in Betrieb seit 2022-10-06
+  RE-MAR     27-RE-MAR    Markstraße             in Betrieb seit 2015-05-01
+  SK-BRE-O   17-SK-BRE-O  Breitenbachplatz Ost   in Betrieb seit 2016-05-01
+  SK-BRE-W   17-SK-BRE-W  Breitenbachplatz West  in Betrieb seit 2016-05-01
+  SP-KLO-N   15-SP-KLO-N  Klosterstraße Nord     in Betrieb seit 2016-06-01
+  SP-KLO-S   15-SP-KLO-S  Klosterstraße Süd      in Betrieb seit 2016-05-01
+  SP-NO-O    16-SP-NO-O   Nonnendammallee Ost    in Betrieb seit 2023-11-22
+  SP-NO-W    16-SP-NO-W   Nonnendammallee West   in Betrieb seit 2023-11-22
+  TK-KAI     23-TK-KAI    Kaisersteg             in Betrieb seit 2016-05-01
+  TS-MAR-N   20-TS-MAR-N  Mariendorfer Damm Nord in Betrieb seit 2016-05-01
+  TS-MAR-S   20-TS-MAR-S  Mariendorfer Damm Süd  in Betrieb seit 2016-05-01
+  TS-MON     19-TS-MON    Monumentenstraße       in Betrieb seit 2015-05-01
+  TS-YOR-O   18-TS-YOR-O  Yorckstraße Ost        in Betrieb seit 2015-04-01
+  TS-YOR-W   18-TS-YOR-W  Yorkstraße West        in Betrieb seit 2015-04-01
+
+Kontrollschritt K1: Zuordnung aller Zählstellen-Spalten zu den Standortdaten
+  Jahresdatei 2012: 26 Zählstellen-Spalten zugeordnet
+  Jahresdatei 2013: 26 Zählstellen-Spalten zugeordnet
+  Jahresdatei 2014: 26 Zählstellen-Spalten zugeordnet
+  Jahresdatei 2015: 26 Zählstellen-Spalten zugeordnet
+  Jahresdatei 2016: 26 Zählstellen-Spalten zugeordnet
+  Jahresdatei 2017: 26 Zählstellen-Spalten zugeordnet
+  Jahresdatei 2018: 26 Zählstellen-Spalten zugeordnet
+  Jahresdatei 2019: 26 Zählstellen-Spalten zugeordnet
+  Jahresdatei 2020: 26 Zählstellen-Spalten zugeordnet
+  Jahresdatei 2021: 29 Zählstellen-Spalten zugeordnet
+  Jahresdatei 2022: 30 Zählstellen-Spalten zugeordnet
+  Jahresdatei 2023: 33 Zählstellen-Spalten zugeordnet
+  Jahresdatei 2024: 35 Zählstellen-Spalten zugeordnet
+  Jahresdatei 2025: 35 Zählstellen-Spalten zugeordnet
+K1 Ergebnis: OK — alle Spalten eindeutig zugeordnet
+
+Kontrollschritt K2: Inbetriebnahmedaten in Spaltenköpfen vs. Standortdaten
+  Abweichung Jahresdatei 2012 Spalte 14 (SP-KLO-S): Kopf 2016-06-01 != Standortdaten 2016-05-01
+  Abweichung Jahresdatei 2013 Spalte 14 (SP-KLO-S): Kopf 2016-06-01 != Standortdaten 2016-05-01
+  Abweichung Jahresdatei 2014 Spalte 14 (SP-KLO-S): Kopf 2016-06-01 != Standortdaten 2016-05-01
+  Abweichung Jahresdatei 2015 Spalte 14 (SP-KLO-S): Kopf 2016-06-01 != Standortdaten 2016-05-01
+  Abweichung Jahresdatei 2016 Spalte 14 (SP-KLO-S): Kopf 2016-06-01 != Standortdaten 2016-05-01
+  Abweichung Jahresdatei 2017 Spalte 14 (SP-KLO-S): Kopf 2016-06-01 != Standortdaten 2016-05-01
+  Abweichung Jahresdatei 2018 Spalte 14 (SP-KLO-S): Kopf 2016-06-01 != Standortdaten 2016-05-01
+  Abweichung Jahresdatei 2019 Spalte 14 (SP-KLO-S): Kopf 2016-06-01 != Standortdaten 2016-05-01
+  Abweichung Jahresdatei 2020 Spalte 14 (SP-KLO-S): Kopf 2016-06-01 != Standortdaten 2016-05-01
+  Abweichung Jahresdatei 2021 Spalte 14 (SP-KLO-S): Kopf 2016-06-01 != Standortdaten 2016-05-01
+  Abweichung Jahresdatei 2022 Spalte 14 (SP-KLO-S): Kopf 2016-06-01 != Standortdaten 2016-05-01
+  Abweichung Jahresdatei 2023 Spalte 21 (SP-KLO-S): Kopf 2016-06-01 != Standortdaten 2016-05-01
+  Abweichung Jahresdatei 2024 Spalte 21 (SP-KLO-S): Kopf 2016-06-01 != Standortdaten 2016-05-01
+  Abweichung Jahresdatei 2025 Spalte 21 (SP-KLO-S): Kopf 2016-06-01 != Standortdaten 2016-05-01
+K2 Ergebnis: 14 Abweichungen — Hinweis zur Rohdatenquelle (keine Auswirkung auf die Zuordnung): Spaltenkopf 2016-06-01 vs. 'Standortdaten' 2016-05-01 (SP-KLO-S). Für 15-SP-KLO-S beginnen die Messwerte tatsächlich am 01.05.2016 → 'Standortdaten' ist korrekt, der Spaltenkopf enthält einen Tippfehler.
+
+Kontrollschritt K3: Blatt 'Jahresdatei 2012' enthält zusätzlich das Jahr 2013 — Identitätsprüfung gegen 'Jahresdatei 2013'
+Verglichen: 8760 Stundenzeilen, 227760 Zellen; Unterschiede: 0
+K3 Ergebnis: 2013 aus 'Jahresdatei 2012' wird verworfen (Identität bestätigt — dedupliziert)
+
+Bereinigung / Transformation (Unpivoten):
+  - fehlende Werte (leere Zelle/'') = Datenlücke -> wird verworfen (keine Imputation, keine Nullverwechslung)
+  - Wert 0 = echte Nullmessung -> wird behalten
+  - abgeleitete Felder: datum, stunde, wochentag, zaehlzeit
+  - leere Zeilen am Blattende werden verworfen
+  Jahresdatei 2012: 8784 Stundenzeilen, 0 Leerzeilen verworfen, 8760 duplizierte 2013-Zeilen verworfen, 7342 Zählwerte
+  Jahresdatei 2013: 8760 Stundenzeilen, 0 Leerzeilen verworfen, 8760 Zählwerte
+  Jahresdatei 2014: 8760 Stundenzeilen, 0 Leerzeilen verworfen, 8760 Zählwerte
+  Jahresdatei 2015: 8760 Stundenzeilen, 0 Leerzeilen verworfen, 83601 Zählwerte
+  Jahresdatei 2016: 8784 Stundenzeilen, 0 Leerzeilen verworfen, 191288 Zählwerte
+  Jahresdatei 2017: 8760 Stundenzeilen, 20 Leerzeilen verworfen, 227039 Zählwerte
+  Jahresdatei 2018: 8760 Stundenzeilen, 19 Leerzeilen verworfen, 227738 Zählwerte
+  Jahresdatei 2019: 8759 Stundenzeilen, 20 Leerzeilen verworfen, 227702 Zählwerte
+  Jahresdatei 2020: 8784 Stundenzeilen, 0 Leerzeilen verworfen, 226415 Zählwerte
+  Jahresdatei 2021: 8760 Stundenzeilen, 2 Leerzeilen verworfen, 218169 Zählwerte
+  Jahresdatei 2022: 8760 Stundenzeilen, 0 Leerzeilen verworfen, 221182 Zählwerte
+  Jahresdatei 2023: 8760 Stundenzeilen, 0 Leerzeilen verworfen, 266471 Zählwerte
+  Jahresdatei 2024: 8784 Stundenzeilen, 0 Leerzeilen verworfen, 301558 Zählwerte
+  Jahresdatei 2025: 8760 Stundenzeilen, 0 Leerzeilen verworfen, 302174 Zählwerte
+Werttypen in den Zählspalten: {'NoneType': 546573, 'str': 406874, 'int': 2518199}
+Negative Werte: 0; Werte vor Inbetriebnahme der Zählstelle: 0
+
+Kontrollschritt K4: Zeitstempel je Jahr (erwartet: 24 h/Tag, lückenlos)
+  2012: 8784 Stundenzeilen (erwartet 8784) OK
+  2013: 8760 Stundenzeilen (erwartet 8760) OK
+  2014: 8760 Stundenzeilen (erwartet 8760) OK
+  2015: 8760 Stundenzeilen (erwartet 8760) OK
+  2016: 8784 Stundenzeilen (erwartet 8784) OK
+  2017: 8760 Stundenzeilen (erwartet 8760) OK
+  2018: 8760 Stundenzeilen (erwartet 8760) OK
+  2019: 8759 Stundenzeilen (erwartet 8760) UNGÜLTIG — fehlt: 2019-03-31 02:00:00
+  2020: 8784 Stundenzeilen (erwartet 8784) OK
+  2021: 8760 Stundenzeilen (erwartet 8760) OK
+  2022: 8760 Stundenzeilen (erwartet 8760) OK
+  2023: 8760 Stundenzeilen (erwartet 8760) OK
+  2024: 8784 Stundenzeilen (erwartet 8784) OK
+  2025: 8760 Stundenzeilen (erwartet 8760) OK
+K4 Ergebnis: Datenlücke in der Rohdatenquelle: 2019 fehlt 2019-03-31 02:00:00 — wird nicht imputiert, bleibt als fehlender Wert bestehen.
+
+Kontrollschritt K5: Wertebereich und Typen
+  Alle Zählwerte sind nicht-negativ Ganzzahlen: OK
+  Alle nicht-leeren Zellen sind Ganzzahlen (keine Textwerte): OK
+
+Schreibe bereinigte Langtabelle: /opt/data/radzaehlung_ana/radzaehlung_rein.csv (2518199 Zählstunden)
+
+Ergebnis: Summe der Raddurchfahrten je Wochentag und Zeitraum (alle Jahre 2012–2025, alle 35 Zählstellen):
+       Wochentag  Nacht (Stunden)   Tag (Stunden)  Abend (Stunden)           Summe
+          Montag         1564379        28205671         6304191        36074241
+        Dienstag         1690733        30222372         7064668        38977773
+        Mittwoch         1771021        29721815         7274626        38767462
+      Donnerstag         1779086        28774422         7090439        37643947
+         Freitag         1770499        26332737         6309323        34412559
+         Samstag         1745971        17685722         5103230        24534923
+         Sonntag         1684858        15742840         4074918        21502616
+
+Kontrollschritt K6: Summe der drei Zeitanteile je Wochentag = 100 %
+  Montag: 100.0000000000 % OK
+  Dienstag: 100.0000000000 % OK
+  Mittwoch: 100.0000000000 % OK
+  Donnerstag: 100.0000000000 % OK
+  Freitag: 100.0000000000 % OK
+  Samstag: 100.0000000000 % OK
+  Sonntag: 100.0000000000 % OK
+K6 Ergebnis: OK
+
+Schreibe Ergebnistabelle: /opt/data/radzaehlung_ana/ergebnis_wochentage.csv
+Schreibe Heatmap: /opt/data/radzaehlung_ana/heatmap_wochentage_zeiten.png
+Schreibe Dokumentation: /opt/data/radzaehlung_ana/README.md
